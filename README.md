@@ -1,6 +1,6 @@
 # OSCPv3
-HTB: Eighteen 11 Apr 2026 # Windows and chisel stuff blew over my head, otherwise not too difficult  
-HTB: Browsed 28 Mar 2026 # SSRF + bash arithmetic injection felt arbitrarily engineered, pycache stuff interesting, not hard  
+✅ HTB: Eighteen 11 Apr 2026 # Windows and chisel stuff blew over my head, otherwise not too difficult  
+✅ HTB: Browsed 28 Mar 2026 # SSRF + bash arithmetic injection felt arbitrarily engineered, pycache stuff interesting, not hard  
 HTB: Expressway 07 Mar 2026 # gonna be not hard, but idk this ipsec vpn stuff   
 HTB: Signed 07 Feb 2026 # Windows  
 HTB: Editor 06 Dec 2025  
@@ -44,7 +44,7 @@ HTB: Intelligence 27 Nov 2021 # Windows and Active Directory enumeration and exp
 HTB: Blackfield 03 Oct 2020 # Windows  
 HTB: Magic 22 Aug 2020  
 HTB: Cascade 25 Jul 2020 # credentials from Windows enumeration  
-HTB: Sauna 18 Jul 2020 # easy AD  
+✅ HTB: Sauna 18 Jul 2020 # easy AD  
 HTB: ServMon 20 Jun 2020 # Windows  
 HTB: Monteverde 13 Jun 2020 # AD  
 HTB: Forest 21 Mar 2020 # windows  
@@ -52,4 +52,4 @@ HTB: Heist 30 Nov 2019 # windows
 HTB: Networked 16 Nov 2019 # easy linux   
 HTB: Help 08 Jun 2019 # easy linux box  
 HTB: Access 02 Mar 2019 # easy Windows, but a lot to learn still  
-HTB: Active 08 Dec 2018 # easy box to learn AD  
+✅ HTB: Active 08 Dec 2018 # easy box to learn AD  
